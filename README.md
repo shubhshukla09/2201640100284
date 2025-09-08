@@ -154,7 +154,6 @@ This project's under the MIT License – go wild!
 
 ## 🙏 Shoutouts
 
-- Built with [Create React App](https://create-react-app.dev/)
 - UI goodies from [Material-UI](https://mui.com/)
 - Icons courtesy of [Material Icons](https://fonts.google.com/icons)
 
